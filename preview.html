@@ -216,6 +216,12 @@ html{scroll-behavior:smooth}
 .av #viewer .btn{margin-top:14px}
 .av ol.steps.six{grid-template-columns:repeat(3,1fr)}
 .av ol.steps.six li{background:rgba(42,39,51,.72);border:1px solid var(--line);border-top:3px solid var(--fill);border-radius:14px;padding:20px;font-weight:700}
+@media(min-width:1001px){.av ol.steps.six{grid-template-columns:repeat(6,1fr);gap:10px}
+.av ol.steps.six li{padding:16px 12px;font-size:14px;line-height:1.4;hyphens:manual}}
+@media(min-width:1001px){.av .two.three.rules{grid-template-columns:repeat(6,1fr);gap:10px}
+.av .two.three.rules .card{padding:16px 12px;gap:10px}
+.av .two.three.rules h3{font-size:14px;line-height:1.2;margin:0}
+.av .two.three.rules p{font-size:13px;line-height:1.45}}
 .av .backstage{margin-top:40px;padding:26px;border:1px solid var(--line);border-radius:18px;background:rgba(42,39,51,.55)}
 .av .backstage ul{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:16px}
 .av .backstage li{font-size:14px;line-height:1.45;color:var(--muted)}
